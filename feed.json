@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-28T06:01:37Z",
+  "updated": "2026-11-28T16:34:46Z",
   "news": [
+    {
+      "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-28T14:00:00Z",
+      "snippet": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models."
+    },
     {
       "title": "Android\u2019s DIY widgets are a bit of vibe-coding fun",
       "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
@@ -149,13 +156,6 @@
       "snippet": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company."
     },
     {
-      "title": "Even the best AI agents struggle with everyday life",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-24T21:33:29Z",
-      "snippet": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new prob"
-    },
-    {
       "title": "Jensen Huang reportedly tells Nvidia staff it\u2019s \u2018not true\u2019 Trump got him rehired",
       "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
       "source": "The Verge",
@@ -181,52 +181,52 @@
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
       "displayName": "Inkling 2 Mini",
-      "downloads": 3302340
+      "downloads": 3621301
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "displayName": "Ternary Bonsai 2.5 27B",
-      "downloads": 382546
+      "downloads": 473980
     },
     {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "displayName": "Inkling 2 Mini Uncensored",
-      "downloads": 1059763
+      "downloads": 1297386
     },
     {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "displayName": "Inkling 2 Mini GSQ RCO",
-      "downloads": 24931
+      "downloads": 97896
     },
     {
       "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
       "displayName": "Inkling 2 Mini abliterated",
-      "downloads": 21019
+      "downloads": 22971
     },
     {
       "id": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
       "displayName": "Qwen3.8 27B NariQ",
-      "downloads": 30849
+      "downloads": 39569
     },
     {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "displayName": "Qwen Image 2.1 Uncensored Omni Quantized",
-      "downloads": 602227
+      "downloads": 636548
     },
     {
       "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
       "displayName": "Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored NEO CODER MAX MTP",
-      "downloads": 1919755
+      "downloads": 1956180
     },
     {
       "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
       "displayName": "Huihui Qwen3.8 27B abliterated",
-      "downloads": 4694969
+      "downloads": 4711632
     },
     {
-      "id": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
-      "displayName": "Qwen3.5 9B The Defiant Fable Uncensored Heretic NEO IMATRIX MAX MTP",
-      "downloads": 2180957
+      "id": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+      "displayName": "Ternary Bonsai 2.5 27B Uncensored",
+      "downloads": 37934
     }
   ]
 }
