@@ -1,6 +1,34 @@
 {
-  "updated": "2026-11-29T14:57:21Z",
+  "updated": "2026-11-29T22:26:07Z",
   "news": [
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T21:54:57Z",
+      "snippet": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "publishedAt": "2026-11-29T21:43:48Z",
+      "snippet": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i"
+    },
+    {
+      "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T21:29:31Z",
+      "snippet": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-29T15:36:00Z",
+      "snippet": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+    },
     {
       "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -135,13 +163,6 @@
       "snippet": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center "
     },
     {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-25T14:10:18Z",
-      "snippet": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
-    },
-    {
       "title": "Has vibe coding made open source the new normal for synths?",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
       "source": "The Verge",
@@ -149,44 +170,23 @@
       "snippet": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, l"
     },
     {
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-25T13:00:00Z",
-      "snippet": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurance"
-    },
-    {
-      "title": "Yale\u2019s Sonnenfeld: Nvidia is a \u2018detriment\u2019 to US industrial might \u2014 not a champion",
-      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-25T00:12:02Z",
-      "snippet": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House\u2013backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \""
-    },
-    {
       "title": "Jensen Huang reportedly tells Nvidia staff it\u2019s \u2018not true\u2019 Trump got him rehired",
       "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
       "source": "The Verge",
       "publishedAt": "2026-11-24T20:02:03Z",
       "snippet": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders hel"
-    },
-    {
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "source": "The Verge",
-      "publishedAt": "2026-11-24T18:15:00Z",
-      "snippet": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questio"
     }
   ],
   "trending": [
     {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "displayName": "Inkling 2 Mini",
-      "downloads": 3926671
-    },
-    {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "displayName": "Ternary Bonsai 2.5 27B",
       "downloads": 554366
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "displayName": "Inkling 2 Mini",
+      "downloads": 3926671
     },
     {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
@@ -209,24 +209,24 @@
       "downloads": 43939
     },
     {
-      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-      "displayName": "Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored NEO CODER MAX MTP",
-      "downloads": 1976924
-    },
-    {
       "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
       "displayName": "Qwen Image 2.1 Uncensored Omni Quantized",
       "downloads": 677672
     },
     {
-      "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-      "displayName": "Huihui Qwen3.8 27B abliterated",
-      "downloads": 4732665
+      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "displayName": "Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored NEO CODER MAX MTP",
+      "downloads": 1976924
     },
     {
       "id": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
       "displayName": "Ternary Bonsai 2.5 27B Uncensored",
       "downloads": 46420
+    },
+    {
+      "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "displayName": "Huihui Qwen3.8 27B abliterated",
+      "downloads": 4732665
     }
   ]
 }
