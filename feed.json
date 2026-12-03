@@ -1,6 +1,118 @@
 {
-  "updated": "2026-12-02T07:29:43Z",
+  "updated": "2026-12-03T09:45:01Z",
   "news": [
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-03T02:10:36Z",
+      "snippet": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+    },
+    {
+      "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T20:46:53Z",
+      "snippet": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T19:29:16Z",
+      "snippet": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge",
+      "publishedAt": "2026-12-02T19:01:43Z",
+      "snippet": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T17:02:00Z",
+      "snippet": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T16:55:23Z",
+      "snippet": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+    },
+    {
+      "title": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI lab"
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "snippet": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T14:35:00Z",
+      "snippet": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge",
+      "publishedAt": "2026-12-02T14:30:00Z",
+      "snippet": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on Ch"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "snippet": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+    },
+    {
+      "title": "Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T13:01:50Z",
+      "snippet": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+    },
+    {
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T13:00:00Z",
+      "snippet": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora\u2019s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T13:00:00Z",
+      "snippet": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "source": "The Verge",
+      "publishedAt": "2026-12-02T12:27:57Z",
+      "snippet": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Fav"
+    },
+    {
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "source": "The Verge",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "snippet": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with"
+    },
     {
       "title": "The unfolding Jensen Huang scandal: a timeline",
       "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
@@ -44,46 +156,11 @@
       "snippet": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an in"
     },
     {
-      "title": "There\u2019s a lot of open-source robotics data all of a sudden",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T20:50:04Z",
-      "snippet": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
-    },
-    {
       "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
       "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
       "source": "The Verge",
       "publishedAt": "2026-12-01T20:45:10Z",
       "snippet": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlinin"
-    },
-    {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T20:16:23Z",
-      "snippet": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
-    },
-    {
-      "title": "Meta\u2019s Muse Charm is officially on sale",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T20:11:18Z",
-      "snippet": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
-    },
-    {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T18:59:25Z",
-      "snippet": "New independent safety evaluations find OpenAI and Anthropic\u2019s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo"
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T17:45:00Z",
-      "snippet": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
     },
     {
       "title": "Muse Charm launches this week, and it\u2019s going on sale today",
@@ -93,140 +170,63 @@
       "snippet": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The M"
     },
     {
-      "title": "US judge admonishes lawyer who \u2018almost entirely depended\u2019 on real-time AI use in court",
-      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T17:15:52Z",
-      "snippet": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing."
-    },
-    {
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T16:01:24Z",
-      "snippet": "Google is expanding its \u2018Favorites\u2019 feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
-    },
-    {
       "title": "Read Jensen Huang\u2019s opening remarks to Congress: \u2018I made serious mistakes\u2019",
       "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
       "source": "The Verge",
       "publishedAt": "2026-12-01T15:21:28Z",
       "snippet": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capito"
-    },
-    {
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T15:10:22Z",
-      "snippet": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset ami"
-    },
-    {
-      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "source": "The Verge",
-      "publishedAt": "2026-12-01T14:55:32Z",
-      "snippet": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers "
-    },
-    {
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T14:00:00Z",
-      "snippet": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals"
-    },
-    {
-      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-      "source": "The Verge",
-      "publishedAt": "2026-12-01T11:48:41Z",
-      "snippet": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said i"
-    },
-    {
-      "title": "India leads Soket\u2019s $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T08:30:00Z",
-      "snippet": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
-    },
-    {
-      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "snippet": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
-    },
-    {
-      "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "source": "The Verge",
-      "publishedAt": "2026-11-30T23:06:28Z",
-      "snippet": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. T"
-    },
-    {
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "source": "The Verge",
-      "publishedAt": "2026-11-30T20:32:52Z",
-      "snippet": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earli"
-    },
-    {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge",
-      "publishedAt": "2026-11-30T19:14:07Z",
-      "snippet": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the count"
     }
   ],
   "trending": [
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "displayName": "Ternary Bonsai 2.5 27B",
-      "downloads": 793413
-    },
-    {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "displayName": "Inkling 2 Mini",
-      "downloads": 4564134
+      "downloads": 881090
     },
     {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "displayName": "Inkling 2 Mini GSQ RCO",
-      "downloads": 201798
+      "downloads": 230289
     },
     {
-      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "displayName": "Inkling 2 Mini Uncensored",
-      "downloads": 1758702
-    },
-    {
-      "id": "oracomputing/Inkling-2-Mini-Ora-GGUF",
-      "displayName": "Inkling 2 Mini Ora",
-      "downloads": 0
-    },
-    {
-      "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
-      "displayName": "Inkling 2 Mini abliterated",
-      "downloads": 30850
-    },
-    {
-      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-      "displayName": "Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored NEO CODER MAX MTP",
-      "downloads": 2002786
-    },
-    {
-      "id": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-      "displayName": "Ternary Bonsai 2.5 27B Uncensored",
-      "downloads": 77037
-    },
-    {
-      "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
-      "displayName": "Qwen Image 2.1 Uncensored Omni Quantized",
-      "downloads": 739215
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "displayName": "Inkling 2 Mini",
+      "downloads": 4862336
     },
     {
       "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
       "displayName": "Looped Qwen3.8 Flash Next",
       "downloads": 0
+    },
+    {
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "displayName": "Inkling 2 Mini Uncensored",
+      "downloads": 1903528
+    },
+    {
+      "id": "ai-sage/GigaChat4-37B-A4B-GGUF",
+      "displayName": "GigaChat4 37B A4B",
+      "downloads": 68926
+    },
+    {
+      "id": "oracomputing/Inkling-2-Mini-Ora-GGUF",
+      "displayName": "Inkling 2 Mini Ora",
+      "downloads": 9018
+    },
+    {
+      "id": "ccore/Inkling-2-Mini-3D-Coder",
+      "displayName": "Inkling 2 Mini 3D Coder",
+      "downloads": 62392
+    },
+    {
+      "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+      "displayName": "Inkling 2 Mini abliterated",
+      "downloads": 35050
+    },
+    {
+      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "displayName": "Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored NEO CODER MAX MTP",
+      "downloads": 2031010
     }
   ]
 }
