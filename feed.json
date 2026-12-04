@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-04T07:03:00Z",
+  "updated": "2026-12-04T16:36:42Z",
   "news": [
+    {
+      "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "publishedAt": "2026-12-04T13:57:34Z",
+      "snippet": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-04T13:00:00Z",
+      "snippet": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "snippet": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypot"
+    },
     {
       "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -128,25 +149,11 @@
       "snippet": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography"
     },
     {
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "source": "The Verge",
-      "publishedAt": "2026-12-03T15:00:00Z",
-      "snippet": "Today, I\u2019m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn\u2019t worr"
-    },
-    {
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
       "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-03T14:20:33Z",
       "snippet": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
-    },
-    {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "source": "The Verge",
-      "publishedAt": "2026-12-03T10:28:30Z",
-      "snippet": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government \u200cguidance for bolstering protections in ligh"
     },
     {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -168,30 +175,18 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-02T19:29:16Z",
       "snippet": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-02T17:02:00Z",
-      "snippet": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
     }
   ],
   "trending": [
-    {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "displayName": "Ternary Bonsai 2.5 27B",
-      "downloads": 962541
-    },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
       "downloads": 0
     },
     {
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "displayName": "Inkling 2 Mini GSQ RCO",
-      "downloads": 261617
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "displayName": "Ternary Bonsai 2.5 27B",
+      "downloads": 962541
     },
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
@@ -199,8 +194,18 @@
       "downloads": 5151924
     },
     {
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "displayName": "Inkling 2 Mini GSQ RCO",
+      "downloads": 261617
+    },
+    {
       "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
       "displayName": "Looped Qwen3.8 Flash Next",
+      "downloads": 0
+    },
+    {
+      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "displayName": "Qwen4 35B A3B abliterated",
       "downloads": 0
     },
     {
@@ -209,19 +214,14 @@
       "downloads": 2029583
     },
     {
-      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-      "displayName": "Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored NEO CODER MAX MTP",
-      "downloads": 2016937
-    },
-    {
       "id": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
       "displayName": "MiniCPM5 15B A2.5B",
       "downloads": 7
     },
     {
-      "id": "ccore/Inkling-2-Mini-3D-Coder",
-      "displayName": "Inkling 2 Mini 3D Coder",
-      "downloads": 79933
+      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "displayName": "Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored NEO CODER MAX MTP",
+      "downloads": 2016937
     },
     {
       "id": "oracomputing/Inkling-2-Mini-Ora-GGUF",
