@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-05T00:33:15Z",
+  "updated": "2026-12-05T10:05:11Z",
   "news": [
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-05T01:29:08Z",
+      "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    },
     {
       "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -168,25 +175,23 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-03T15:48:02Z",
       "snippet": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and politica"
-    },
-    {
-      "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-03T15:17:42Z",
-      "snippet": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
     }
   ],
   "trending": [
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 0
+      "downloads": 3578373
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "displayName": "Ternary Bonsai 2.5 27B",
-      "downloads": 962541
+      "downloads": 1053547
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "displayName": "Qwen4 35B A3B Uncensored",
+      "downloads": 63594
     },
     {
       "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
@@ -196,12 +201,7 @@
     {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Qwen4 35B A3B abliterated",
-      "downloads": 0
-    },
-    {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 0
+      "downloads": 81066
     },
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
@@ -211,22 +211,22 @@
     {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "displayName": "Inkling 2 Mini GSQ RCO",
-      "downloads": 261617
+      "downloads": 303708
     },
     {
-      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "displayName": "Inkling 2 Mini Uncensored",
-      "downloads": 2190802
+      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "displayName": "Qwen4 35B A3B OBLITERATED",
+      "downloads": 294
     },
     {
-      "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-      "displayName": "Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored NEO CODER MAX MTP",
-      "downloads": 2009709
+      "id": "strata-engine/Qwen4-35B-A3B-Strata",
+      "displayName": "Qwen4 35B A3B Strata",
+      "downloads": 24564
     },
     {
-      "id": "ccore/Inkling-2-Mini-3D-Coder",
-      "displayName": "Inkling 2 Mini 3D Coder",
-      "downloads": 79933
+      "id": "unsloth/Qwen3.8-27B-GGUF",
+      "displayName": "Qwen3.8 27B",
+      "downloads": 8967032
     }
   ]
 }
