@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-05T10:05:11Z",
+  "updated": "2026-12-05T19:48:34Z",
   "news": [
+    {
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-05T18:51:03Z",
+      "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-05T16:45:11Z",
+      "snippet": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony."
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "publishedAt": "2026-12-05T15:00:00Z",
+      "snippet": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that c"
+    },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -154,44 +175,23 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-03T16:40:08Z",
       "snippet": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv"
-    },
-    {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-03T16:27:49Z",
-      "snippet": "Aikido's revenue has grown 400% in 10 months to about $100 million."
-    },
-    {
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "source": "The Verge",
-      "publishedAt": "2026-12-03T16:24:27Z",
-      "snippet": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of "
-    },
-    {
-      "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-03T15:48:02Z",
-      "snippet": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and politica"
     }
   ],
   "trending": [
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 3578373
+      "downloads": 7423061
     },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "displayName": "Ternary Bonsai 2.5 27B",
-      "downloads": 1053547
+      "downloads": 1100607
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 63594
+      "downloads": 472538
     },
     {
       "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
@@ -201,32 +201,32 @@
     {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Qwen4 35B A3B abliterated",
-      "downloads": 81066
-    },
-    {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "displayName": "Inkling 2 Mini",
-      "downloads": 5554777
-    },
-    {
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "displayName": "Inkling 2 Mini GSQ RCO",
-      "downloads": 303708
-    },
-    {
-      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "displayName": "Qwen4 35B A3B OBLITERATED",
-      "downloads": 294
+      "downloads": 188804
     },
     {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 24564
+      "downloads": 273879
     },
     {
-      "id": "unsloth/Qwen3.8-27B-GGUF",
-      "displayName": "Qwen3.8 27B",
-      "downloads": 8967032
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "displayName": "Inkling 2 Mini",
+      "downloads": 5779462
+    },
+    {
+      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "displayName": "Qwen4 35B A3B OBLITERATED",
+      "downloads": 1253
+    },
+    {
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "displayName": "Inkling 2 Mini GSQ RCO",
+      "downloads": 320847
+    },
+    {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "displayName": "Qwen4 35B A3B abliterated UD",
+      "downloads": 173664
     }
   ]
 }
