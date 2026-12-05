@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-04T16:36:42Z",
+  "updated": "2026-12-05T00:33:15Z",
   "news": [
+    {
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-05T00:14:47Z",
+      "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-04T22:07:35Z",
+      "snippet": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory."
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-04T21:02:42Z",
+      "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+    },
+    {
+      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-04T18:52:15Z",
+      "snippet": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "publishedAt": "2026-12-04T18:45:03Z",
+      "snippet": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came"
+    },
     {
       "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
@@ -140,41 +175,6 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-03T15:17:42Z",
       "snippet": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
-    },
-    {
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "source": "The Verge",
-      "publishedAt": "2026-12-03T15:16:24Z",
-      "snippet": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography"
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-03T14:20:33Z",
-      "snippet": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
-    },
-    {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-03T02:10:36Z",
-      "snippet": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
-    },
-    {
-      "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-02T20:46:53Z",
-      "snippet": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
-    },
-    {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-02T19:29:16Z",
-      "snippet": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
     }
   ],
   "trending": [
@@ -189,16 +189,6 @@
       "downloads": 962541
     },
     {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "displayName": "Inkling 2 Mini",
-      "downloads": 5151924
-    },
-    {
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "displayName": "Inkling 2 Mini GSQ RCO",
-      "downloads": 261617
-    },
-    {
       "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
       "displayName": "Looped Qwen3.8 Flash Next",
       "downloads": 0
@@ -209,24 +199,34 @@
       "downloads": 0
     },
     {
-      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "displayName": "Inkling 2 Mini Uncensored",
-      "downloads": 2029583
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "displayName": "Qwen4 35B A3B Uncensored",
+      "downloads": 0
     },
     {
-      "id": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
-      "displayName": "MiniCPM5 15B A2.5B",
-      "downloads": 7
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "displayName": "Inkling 2 Mini",
+      "downloads": 5554777
+    },
+    {
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "displayName": "Inkling 2 Mini GSQ RCO",
+      "downloads": 261617
+    },
+    {
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "displayName": "Inkling 2 Mini Uncensored",
+      "downloads": 2190802
     },
     {
       "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
       "displayName": "Qwen3.8 27B TURBO Fable Cold Fusion 735 882 Heretic Uncensored NEO CODER MAX MTP",
-      "downloads": 2016937
+      "downloads": 2009709
     },
     {
-      "id": "oracomputing/Inkling-2-Mini-Ora-GGUF",
-      "displayName": "Inkling 2 Mini Ora",
-      "downloads": 19010
+      "id": "ccore/Inkling-2-Mini-3D-Coder",
+      "displayName": "Inkling 2 Mini 3D Coder",
+      "downloads": 79933
     }
   ]
 }
