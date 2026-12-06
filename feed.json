@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-05T19:48:34Z",
+  "updated": "2026-12-06T01:25:54Z",
   "news": [
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "publishedAt": "2026-12-05T22:46:47Z",
+      "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-05T20:22:40Z",
+      "snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "publishedAt": "2026-12-05T19:49:32Z",
+      "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our"
+    },
     {
       "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -149,32 +170,11 @@
       "snippet": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and "
     },
     {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "source": "The Verge",
-      "publishedAt": "2026-12-03T17:42:52Z",
-      "snippet": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promis"
-    },
-    {
       "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
       "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-03T17:36:34Z",
       "snippet": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
-    },
-    {
-      "title": "LinkedIn still has a ton of AI posts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "source": "The Verge",
-      "publishedAt": "2026-12-03T17:30:05Z",
-      "snippet": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, rep"
-    },
-    {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-03T16:40:08Z",
-      "snippet": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv"
     }
   ],
   "trending": [
@@ -194,11 +194,6 @@
       "downloads": 472538
     },
     {
-      "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
-      "displayName": "Looped Qwen3.8 Flash Next",
-      "downloads": 0
-    },
-    {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Qwen4 35B A3B abliterated",
       "downloads": 188804
@@ -209,19 +204,24 @@
       "downloads": 273879
     },
     {
+      "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+      "displayName": "Looped Qwen3.8 Flash Next",
+      "downloads": 0
+    },
+    {
       "id": "unsloth/Inkling-2-Mini-GGUF",
       "displayName": "Inkling 2 Mini",
       "downloads": 5779462
     },
     {
-      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "displayName": "Qwen4 35B A3B OBLITERATED",
-      "downloads": 1253
-    },
-    {
       "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
       "displayName": "Inkling 2 Mini GSQ RCO",
       "downloads": 320847
+    },
+    {
+      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "displayName": "Qwen4 35B A3B OBLITERATED",
+      "downloads": 1253
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
