@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:25:54Z",
+  "updated": "2026-12-06T09:48:40Z",
   "news": [
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -214,9 +214,9 @@
       "downloads": 5779462
     },
     {
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "displayName": "Inkling 2 Mini GSQ RCO",
-      "downloads": 320847
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "displayName": "Qwen4 35B A3B abliterated UD",
+      "downloads": 173664
     },
     {
       "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
@@ -224,9 +224,9 @@
       "downloads": 1253
     },
     {
-      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 173664
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "displayName": "Inkling 2 Mini GSQ RCO",
+      "downloads": 320847
     }
   ]
 }
