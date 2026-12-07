@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:41:14Z",
+  "updated": "2026-12-07T10:54:50Z",
   "news": [
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -194,19 +194,14 @@
       "downloads": 0
     },
     {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "displayName": "Ternary Bonsai 2.5 27B",
-      "downloads": 1163594
-    },
-    {
-      "id": "strata-engine/Qwen4-35B-A3B-Strata",
-      "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 593545
-    },
-    {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Qwen4 35B A3B abliterated",
       "downloads": 228587
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "displayName": "Ternary Bonsai 2.5 27B",
+      "downloads": 1163594
     },
     {
       "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
@@ -219,14 +214,19 @@
       "downloads": 777324
     },
     {
+      "id": "strata-engine/Qwen4-35B-A3B-Strata",
+      "displayName": "Qwen4 35B A3B Strata",
+      "downloads": 593545
+    },
+    {
       "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
       "displayName": "Looped Qwen3.8 Flash Next",
       "downloads": 0
     },
     {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "displayName": "Inkling 2 Mini",
-      "downloads": 6073224
+      "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
+      "displayName": "Qwen4 35B A3B abliterated Strata",
+      "downloads": 165048
     }
   ]
 }
