@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T01:09:15Z",
+  "updated": "2026-12-08T12:45:46Z",
   "news": [
+    {
+      "title": "New York Times sues Elon Musk\u2019s SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source": "The Verge",
+      "publishedAt": "2026-12-08T11:35:34Z",
+      "snippet": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Fran"
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-08T11:00:00Z",
+      "snippet": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to "
+    },
     {
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
@@ -149,13 +163,6 @@
       "snippet": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that c"
     },
     {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-05T01:29:08Z",
-      "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
-    },
-    {
       "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
       "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
       "source": "The Verge",
@@ -168,65 +175,58 @@
       "source": "The Verge",
       "publishedAt": "2026-12-04T13:57:34Z",
       "snippet": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac"
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "snippet": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypot"
     }
   ],
   "trending": [
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 14430809
+      "downloads": 17046819
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 3389710
+      "downloads": 4287411
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 491350
+      "downloads": 951905
     },
     {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Qwen4 35B A3B abliterated",
-      "downloads": 260664
-    },
-    {
-      "id": "strata-engine/Qwen4-35B-A3B-Strata",
-      "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 831680
-    },
-    {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "displayName": "Ternary Bonsai 2.5 27B",
-      "downloads": 1205913
-    },
-    {
-      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "displayName": "Qwen4 35B A3B OBLITERATED",
-      "downloads": 119254
-    },
-    {
-      "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
-      "displayName": "Looped Qwen3.8 Flash Next",
-      "downloads": 0
+      "downloads": 277656
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 1578002
+      "downloads": 2251329
+    },
+    {
+      "id": "strata-engine/Qwen4-35B-A3B-Strata",
+      "displayName": "Qwen4 35B A3B Strata",
+      "downloads": 1024642
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
       "displayName": "Qwen4 35B A3B abliterated Strata",
-      "downloads": 255666
+      "downloads": 331329
+    },
+    {
+      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "displayName": "Qwen4 35B A3B OBLITERATED",
+      "downloads": 147799
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "displayName": "Ternary Bonsai 2.5 27B",
+      "downloads": 1237445
+    },
+    {
+      "id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+      "displayName": "Qwen4 35B A3B Multilingual Fix LoRA",
+      "downloads": 7874
     }
   ]
 }
