@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-09T00:30:09Z",
+  "updated": "2026-12-09T14:09:17Z",
   "news": [
+    {
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "snippet": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
+    },
+    {
+      "title": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "source": "The Verge",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "snippet": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intellige"
+    },
+    {
+      "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "snippet": "It\u2019s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to tra"
+    },
     {
       "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
       "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
@@ -9,7 +30,7 @@
       "snippet": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
     },
     {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-08T23:06:51Z",
@@ -107,18 +128,18 @@
       "snippet": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least you"
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-08T16:00:00Z",
-      "snippet": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
-    },
-    {
       "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
       "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-08T16:00:00Z",
       "snippet": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-08T16:00:00Z",
+      "snippet": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
     },
     {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -128,25 +149,11 @@
       "snippet": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
     },
     {
-      "title": "Roblox brings its AI game creation tool Build to the US",
+      "title": "Roblox brings its AI game-creation tool Build to the US",
       "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-08T15:41:08Z",
-      "snippet": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
-    },
-    {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-08T15:01:22Z",
-      "snippet": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
-    },
-    {
-      "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-08T14:00:00Z",
-      "snippet": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on thi"
+      "snippet": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games."
     },
     {
       "title": "The Verge\u2019s 2026 in review",
@@ -168,65 +175,58 @@
       "source": "The Verge",
       "publishedAt": "2026-12-07T18:26:12Z",
       "snippet": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit"
-    },
-    {
-      "title": "Welcome to the age of AI paranoia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "source": "The Verge",
-      "publishedAt": "2026-12-07T12:30:00Z",
-      "snippet": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren'"
     }
   ],
   "trending": [
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 17046819
+      "downloads": 19657794
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 4287411
+      "downloads": 5282855
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 951905
+      "downloads": 1597387
     },
     {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Qwen4 35B A3B abliterated",
-      "downloads": 277656
+      "downloads": 298712
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 2251329
+      "downloads": 2935089
     },
     {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 1024642
+      "downloads": 1178393
     },
     {
       "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
       "displayName": "Qwen4 35B A3B OBLITERATED",
-      "downloads": 147799
+      "downloads": 214930
     },
     {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "displayName": "Ternary Bonsai 2.5 27B",
-      "downloads": 1237445
-    },
-    {
-      "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
-      "displayName": "Looped Qwen3.8 Flash Next",
-      "downloads": 0
+      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "displayName": "Qwen4 35B A3B Cyber",
+      "downloads": 59929
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
       "displayName": "Qwen4 35B A3B abliterated Strata",
-      "downloads": 331329
+      "downloads": 405601
+    },
+    {
+      "id": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+      "displayName": "Qwen4 35B A3B UNCENSORED",
+      "downloads": 716882
     }
   ]
 }
