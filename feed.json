@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-11T17:33:10Z",
+  "updated": "2026-12-12T09:05:59Z",
   "news": [
+    {
+      "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-12T00:11:21Z",
+      "snippet": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+    },
+    {
+      "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge",
+      "publishedAt": "2026-12-11T23:13:05Z",
+      "snippet": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed w"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-11T20:57:05Z",
+      "snippet": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "publishedAt": "2026-12-11T19:00:00Z",
+      "snippet": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke mo"
+    },
     {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
@@ -20,7 +48,7 @@
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-11T15:59:27Z",
-      "snippet": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+      "snippet": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
     },
     {
       "title": "The minimalist phones are starting to figure it out",
@@ -62,7 +90,7 @@
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-11T00:55:42Z",
-      "snippet": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+      "snippet": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
     },
     {
       "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -135,13 +163,6 @@
       "snippet": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
     },
     {
-      "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "source": "The Verge",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "snippet": "Today, I\u2019m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic\u2019s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and f"
-    },
-    {
       "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
       "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
       "source": "TechCrunch",
@@ -149,32 +170,11 @@
       "snippet": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
     },
     {
-      "title": "I wore Google\u2019s trendy new AI glasses for a week",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "source": "The Verge",
-      "publishedAt": "2026-12-10T14:00:00Z",
-      "snippet": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, "
-    },
-    {
       "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
       "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-10T13:00:00Z",
       "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
-    },
-    {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-10T02:00:00Z",
-      "snippet": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-10T00:38:14Z",
-      "snippet": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
     }
   ],
   "trending": [
@@ -184,24 +184,19 @@
       "downloads": 24144575
     },
     {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 7178563
-    },
-    {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Qwen4 35B A3B GSQ RCO",
       "downloads": 2793716
     },
     {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "displayName": "Qwen4 35B A3B Uncensored",
+      "downloads": 7178563
+    },
+    {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "displayName": "Qwen4 35B A3B Strata",
       "downloads": 1458348
-    },
-    {
-      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "displayName": "Qwen4 35B A3B abliterated",
-      "downloads": 349429
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
@@ -214,9 +209,9 @@
       "downloads": 453036
     },
     {
-      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "displayName": "Qwen4 35B A3B OBLITERATED",
-      "downloads": 339748
+      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "displayName": "Qwen4 35B A3B abliterated",
+      "downloads": 349429
     },
     {
       "id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
@@ -224,9 +219,14 @@
       "downloads": 26682
     },
     {
-      "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
-      "displayName": "Qwen4 35B A3B abliterated Strata",
-      "downloads": 592969
+      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "displayName": "Qwen4 35B A3B OBLITERATED",
+      "downloads": 339748
+    },
+    {
+      "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
+      "displayName": "Nanbeige4.3 3B",
+      "downloads": 59744
     }
   ]
 }
