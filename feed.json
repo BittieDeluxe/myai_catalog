@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:45:06Z",
+  "updated": "2026-12-13T15:25:55Z",
   "news": [
     {
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -181,52 +181,52 @@
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 3618347
+      "downloads": 4099129
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 26277564
+      "downloads": 28462711
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 8804525
-    },
-    {
-      "id": "strata-engine/Qwen4-35B-A3B-Strata",
-      "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 1617272
+      "downloads": 10046735
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 4930537
+      "downloads": 5609525
     },
     {
       "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
       "displayName": "Qwen4 35B A3B Cyber",
-      "downloads": 681873
+      "downloads": 863786
+    },
+    {
+      "id": "strata-engine/Qwen4-35B-A3B-Strata",
+      "displayName": "Qwen4 35B A3B Strata",
+      "downloads": 1772063
     },
     {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Qwen4 35B A3B abliterated",
-      "downloads": 410785
-    },
-    {
-      "id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
-      "displayName": "Qwen4 35B A3B Multilingual Fix LoRA",
-      "downloads": 35298
+      "downloads": 428154
     },
     {
       "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
       "displayName": "Nanbeige4.3 3B",
-      "downloads": 89357
+      "downloads": 112818
     },
     {
       "id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
       "displayName": "Qwen4 35B A3B Unbound",
-      "downloads": 835820
+      "downloads": 1042437
+    },
+    {
+      "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "displayName": "Huihui Qwen4 35B A3B abliterated",
+      "downloads": 745366
     }
   ]
 }
