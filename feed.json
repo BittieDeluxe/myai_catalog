@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-12T09:05:59Z",
+  "updated": "2026-12-13T01:45:06Z",
   "news": [
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-12T20:50:56Z",
+      "snippet": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "publishedAt": "2026-12-12T19:13:02Z",
+      "snippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-12T18:00:00Z",
+      "snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-12T17:27:55Z",
+      "snippet": "OpenAI reportedly missed most of its revenue targets in November."
+    },
+    {
+      "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "publishedAt": "2026-12-12T17:24:57Z",
+      "snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this w"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge",
+      "publishedAt": "2026-12-12T12:00:00Z",
+      "snippet": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the "
+    },
     {
       "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -100,13 +142,6 @@
       "snippet": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for t"
     },
     {
-      "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "publishedAt": "2026-12-10T21:28:16Z",
-      "snippet": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence"
-    },
-    {
       "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "source": "TechCrunch",
@@ -121,25 +156,11 @@
       "snippet": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
     },
     {
-      "title": "Google\u2019s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge",
-      "publishedAt": "2026-12-10T19:29:32Z",
-      "snippet": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"d"
-    },
-    {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-10T18:49:39Z",
       "snippet": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
-    },
-    {
-      "title": "Cryptography for normies",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "The Verge",
-      "publishedAt": "2026-12-10T17:37:01Z",
-      "snippet": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of go"
     },
     {
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
@@ -154,79 +175,58 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-10T16:00:00Z",
       "snippet": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
-    },
-    {
-      "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-10T15:20:13Z",
-      "snippet": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
-    },
-    {
-      "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-10T14:58:02Z",
-      "snippet": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
-    },
-    {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-10T13:00:00Z",
-      "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
     }
   ],
   "trending": [
     {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "displayName": "Qwen4 35B A3B",
-      "downloads": 24144575
-    },
-    {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 2793716
+      "downloads": 3618347
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "displayName": "Qwen4 35B A3B",
+      "downloads": 26277564
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 7178563
+      "downloads": 8804525
     },
     {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 1458348
+      "downloads": 1617272
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 4166320
+      "downloads": 4930537
     },
     {
       "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
       "displayName": "Qwen4 35B A3B Cyber",
-      "downloads": 453036
+      "downloads": 681873
     },
     {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Qwen4 35B A3B abliterated",
-      "downloads": 349429
+      "downloads": 410785
     },
     {
       "id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
       "displayName": "Qwen4 35B A3B Multilingual Fix LoRA",
-      "downloads": 26682
-    },
-    {
-      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
-      "displayName": "Qwen4 35B A3B OBLITERATED",
-      "downloads": 339748
+      "downloads": 35298
     },
     {
       "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
       "displayName": "Nanbeige4.3 3B",
-      "downloads": 59744
+      "downloads": 89357
+    },
+    {
+      "id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+      "displayName": "Qwen4 35B A3B Unbound",
+      "downloads": 835820
     }
   ]
 }
