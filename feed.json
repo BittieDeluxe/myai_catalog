@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-14T06:00:52Z",
+  "updated": "2026-12-15T04:24:02Z",
   "news": [
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-15T00:46:47Z",
+      "snippet": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-14T20:41:52Z",
+      "snippet": "Perplexity's pivot to enterprise AI is working."
+    },
+    {
+      "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-14T19:38:11Z",
+      "snippet": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-14T19:32:28Z",
+      "snippet": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge",
+      "publishedAt": "2026-12-14T19:00:00Z",
+      "snippet": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speed"
+    },
+    {
+      "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge",
+      "publishedAt": "2026-12-14T18:32:19Z",
+      "snippet": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since"
+    },
+    {
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge",
+      "publishedAt": "2026-12-14T18:16:12Z",
+      "snippet": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri"
+    },
+    {
+      "title": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge",
+      "publishedAt": "2026-12-14T17:37:01Z",
+      "snippet": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems faci"
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge",
+      "publishedAt": "2026-12-14T17:00:00Z",
+      "snippet": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI age"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-14T17:00:00Z",
+      "snippet": "Cooling AI chips has become one of the industry\u2019s most stubborn and expensive bottlenecks."
+    },
+    {
+      "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-14T17:00:00Z",
+      "snippet": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge",
+      "publishedAt": "2026-12-14T15:27:04Z",
+      "snippet": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process"
+    },
+    {
+      "title": "Stack Overflow\u2019s boss insists it isn\u2019t dying",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "source": "The Verge",
+      "publishedAt": "2026-12-14T15:00:00Z",
+      "snippet": "Today, I\u2019m talking with Stack Overflow CEO Prashanth Chandrasekar. It\u2019s Prasanth\u2019s third time on the show, and it\u2019s fair to say our conversations about what Stack Overflow is and who it\u2019s for have bee"
+    },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -16,8 +107,8 @@
       "snippet": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
     },
     {
-      "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "title": "There\u2019s more to the AI Viking slop that\u2019s circulating on the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-13T16:00:00Z",
       "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
@@ -30,7 +121,7 @@
       "snippet": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
+      "title": "Google may have paused its work with data-labeling startup Mercor",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-12T20:50:56Z",
@@ -79,154 +170,63 @@
       "snippet": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
     },
     {
-      "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge",
-      "publishedAt": "2026-12-11T23:13:05Z",
-      "snippet": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed w"
-    },
-    {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-11T20:57:05Z",
       "snippet": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-    },
-    {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge",
-      "publishedAt": "2026-12-11T19:00:00Z",
-      "snippet": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke mo"
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-11T16:10:27Z",
-      "snippet": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-11T16:05:06Z",
-      "snippet": "U.S. officials are exploring \u201csoft nationalization\u201d of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley\u2019s most sough"
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-11T15:59:27Z",
-      "snippet": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
-    },
-    {
-      "title": "The minimalist phones are starting to figure it out",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "source": "The Verge",
-      "publishedAt": "2026-12-11T15:00:00Z",
-      "snippet": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm i"
-    },
-    {
-      "title": "Meta\u2019s Muse Charm is a little too cute",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source": "The Verge",
-      "publishedAt": "2026-12-11T13:00:00Z",
-      "snippet": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who want"
-    },
-    {
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source": "The Verge",
-      "publishedAt": "2026-12-11T13:00:00Z",
-      "snippet": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives "
-    },
-    {
-      "title": "After outcry, Chamberlain decides it doesn\u2019t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge",
-      "publishedAt": "2026-12-11T09:07:13Z",
-      "snippet": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service "
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-11T07:41:20Z",
-      "snippet": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
-    },
-    {
-      "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-11T00:55:42Z",
-      "snippet": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
-    },
-    {
-      "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "publishedAt": "2026-12-10T21:59:56Z",
-      "snippet": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for t"
-    },
-    {
-      "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-10T21:20:03Z",
-      "snippet": "The embattled Nvidia CEO testified in Congress for the third time this month."
     }
   ],
   "trending": [
     {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "displayName": "Qwen4 35B A3B Uncensored",
+      "downloads": 11152849
+    },
+    {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 4099129
+      "downloads": 4500767
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 28462711
-    },
-    {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 10046735
+      "downloads": 30442817
     },
     {
       "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
       "displayName": "Qwen4 35B A3B Cyber",
-      "downloads": 863786
+      "downloads": 1071201
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 5609525
+      "downloads": 6274954
     },
     {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 1772063
+      "downloads": 1922010
     },
     {
       "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Qwen4 35B A3B abliterated",
-      "downloads": 428154
-    },
-    {
-      "id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-      "displayName": "Qwen4 35B A3B Unbound",
-      "downloads": 1042437
+      "downloads": 447540
     },
     {
       "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
       "displayName": "Nanbeige4.3 3B",
-      "downloads": 112818
+      "downloads": 133026
     },
     {
       "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
       "displayName": "Huihui Qwen4 35B A3B abliterated",
-      "downloads": 745366
+      "downloads": 1366082
+    },
+    {
+      "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "displayName": "DeepSeek V4 Pro Qwen3.5 4B UNCENSORED heretic",
+      "downloads": 674223
     }
   ]
 }
