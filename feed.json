@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16T01:50:51Z",
+  "updated": "2026-12-16T13:06:54Z",
   "news": [
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-16T03:42:00Z",
+      "snippet": "Muse app will be available only on iOS in India at launch"
+    },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -9,11 +16,11 @@
       "snippet": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
     },
     {
-      "title": "Goodfire, one of OpenAI\u2019s safety auditors,  raises $200M at $2.1B valuation",
+      "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-15T23:35:00Z",
-      "snippet": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+      "snippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
     },
     {
       "title": "Gemini\u2019s computer use is now free on Mac",
@@ -41,7 +48,7 @@
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-15T20:49:47Z",
-      "snippet": "The virus works by altering a targets\u2019 configuration files, which are read every time an AI agent begins a session."
+      "snippet": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
     },
     {
       "title": "Will a cuter robot get physical AI into homes faster?",
@@ -168,65 +175,58 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-14T19:38:11Z",
       "snippet": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-14T19:32:28Z",
-      "snippet": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
     }
   ],
   "trending": [
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 12116254
+      "downloads": 13017502
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 4766974
+      "downloads": 5044120
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 31858394
+      "downloads": 33426285
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 6740275
-    },
-    {
-      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-      "displayName": "Qwen4 35B A3B Cyber",
-      "downloads": 1241772
-    },
-    {
-      "id": "strata-engine/Qwen4-35B-A3B-Strata",
-      "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 2022576
+      "downloads": 7272867
     },
     {
       "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214",
-      "downloads": 32508
+      "downloads": 550650
     },
     {
-      "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
-      "displayName": "Huihui Qwen4 35B A3B abliterated",
-      "downloads": 1655161
+      "id": "strata-engine/Qwen4-35B-A3B-Strata",
+      "displayName": "Qwen4 35B A3B Strata",
+      "downloads": 2134126
     },
     {
-      "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
-      "displayName": "Nanbeige4.3 3B",
-      "downloads": 150699
+      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "displayName": "Qwen4 35B A3B Cyber",
+      "downloads": 1443710
     },
     {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO",
-      "downloads": 20800
+      "downloads": 160942
+    },
+    {
+      "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "displayName": "Huihui Qwen4 35B A3B abliterated",
+      "downloads": 1960920
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "displayName": "Swift Qwen4 35B A3B GSQ RCO",
+      "downloads": 314257
     }
   ]
 }
