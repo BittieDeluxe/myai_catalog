@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-17T04:28:40Z",
+  "updated": "2026-12-17T12:16:14Z",
   "news": [
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T04:53:24Z",
+      "snippet": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors."
+    },
     {
       "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
@@ -149,13 +156,6 @@
       "snippet": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
     },
     {
-      "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-15T23:35:00Z",
-      "snippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
-    },
-    {
       "title": "Gemini\u2019s computer use is now free on Mac",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "source": "The Verge",
@@ -194,6 +194,11 @@
       "downloads": 33426285
     },
     {
+      "id": "LoyalAI/loyal-6gb",
+      "displayName": "loyal 6gb",
+      "downloads": 1856
+    },
+    {
       "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214",
       "downloads": 550650
@@ -204,9 +209,9 @@
       "downloads": 7272867
     },
     {
-      "id": "LoyalAI/loyal-6gb",
-      "displayName": "loyal 6gb",
-      "downloads": 1856
+      "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "displayName": "Qwen4 35B A3B Fable 5 Coding Distilled",
+      "downloads": 211777
     },
     {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
@@ -214,19 +219,14 @@
       "downloads": 160942
     },
     {
-      "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "displayName": "Qwen4 35B A3B Fable 5 Coding Distilled",
-      "downloads": 211777
-    },
-    {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "displayName": "Qwen4 35B A3B Strata",
       "downloads": 2134126
     },
     {
-      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-      "displayName": "Qwen4 35B A3B Cyber",
-      "downloads": 1443710
+      "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "displayName": "Swift Qwen4 35B A3B GSQ RCO",
+      "downloads": 314257
     }
   ]
 }
