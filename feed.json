@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-17T12:16:14Z",
+  "updated": "2026-12-17T18:47:57Z",
   "news": [
+    {
+      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T18:29:37Z",
+      "snippet": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge",
+      "publishedAt": "2026-12-17T18:12:25Z",
+      "snippet": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the "
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T18:09:35Z",
+      "snippet": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+    },
+    {
+      "title": "Meta\u2019s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T18:00:31Z",
+      "snippet": "The same model powering Muse's voice interactions is now available to developers."
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T18:00:08Z",
+      "snippet": "Claude can also now live translate a conversation with another person"
+    },
+    {
+      "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T17:42:57Z",
+      "snippet": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "snippet": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+    },
+    {
+      "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T15:21:16Z",
+      "snippet": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+    },
+    {
+      "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge",
+      "publishedAt": "2026-12-17T15:00:00Z",
+      "snippet": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the "
+    },
+    {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T14:30:22Z",
+      "snippet": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging "
+    },
+    {
+      "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge",
+      "publishedAt": "2026-12-17T13:30:00Z",
+      "snippet": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come cry"
+    },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -51,13 +128,6 @@
       "snippet": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
     },
     {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T19:13:34Z",
-      "snippet": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
-    },
-    {
       "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "source": "The Verge",
@@ -72,20 +142,6 @@
       "snippet": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager"
     },
     {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T18:00:00Z",
-      "snippet": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T17:39:53Z",
-      "snippet": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
-    },
-    {
       "title": "OpenAI thinks AI agents need to get simpler",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "source": "The Verge",
@@ -93,32 +149,11 @@
       "snippet": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep"
     },
     {
-      "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T15:54:58Z",
-      "snippet": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
-    },
-    {
       "title": "Photoshop and Lightroom will let you disable generative AI",
       "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "source": "The Verge",
       "publishedAt": "2026-12-16T15:45:27Z",
       "snippet": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all gener"
-    },
-    {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T15:34:04Z",
-      "snippet": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T14:00:00Z",
-      "snippet": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
     },
     {
       "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
@@ -140,93 +175,58 @@
       "source": "The Verge",
       "publishedAt": "2026-12-16T12:00:00Z",
       "snippet": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Custom"
-    },
-    {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-16T03:42:00Z",
-      "snippet": "The Muse app will be available only on iOS in India at launch."
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-15T23:48:41Z",
-      "snippet": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
-    },
-    {
-      "title": "Gemini\u2019s computer use is now free on Mac",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge",
-      "publishedAt": "2026-12-15T21:45:14Z",
-      "snippet": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live pre"
-    },
-    {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "source": "The Verge",
-      "publishedAt": "2026-12-15T21:09:49Z",
-      "snippet": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well"
-    },
-    {
-      "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "source": "The Verge",
-      "publishedAt": "2026-12-15T19:00:00Z",
-      "snippet": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found t"
     }
   ],
   "trending": [
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 13017502
+      "downloads": 13846172
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 5044120
+      "downloads": 5480647
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 33426285
+      "downloads": 34959868
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
-      "downloads": 1856
+      "downloads": 90204
     },
     {
       "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214",
-      "downloads": 550650
-    },
-    {
-      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 7272867
+      "downloads": 1021422
     },
     {
       "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "displayName": "Qwen4 35B A3B Fable 5 Coding Distilled",
-      "downloads": 211777
+      "downloads": 285698
+    },
+    {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "displayName": "Qwen4 35B A3B abliterated UD",
+      "downloads": 7815924
     },
     {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO",
-      "downloads": 160942
+      "downloads": 269389
     },
     {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 2134126
+      "downloads": 2238992
     },
     {
       "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Swift Qwen4 35B A3B GSQ RCO",
-      "downloads": 314257
+      "downloads": 365086
     }
   ]
 }
