@@ -1,12 +1,33 @@
 {
-  "updated": "2026-12-16T22:00:19Z",
+  "updated": "2026-12-17T04:28:40Z",
   "news": [
+    {
+      "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T01:09:22Z",
+      "snippet": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-17T00:21:58Z",
+      "snippet": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-16T22:01:11Z",
+      "snippet": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+    },
     {
       "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-16T20:48:54Z",
-      "snippet": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new "
+      "snippet": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new"
     },
     {
       "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -142,32 +163,11 @@
       "snippet": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live pre"
     },
     {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-15T21:34:10Z",
-      "snippet": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
-    },
-    {
       "title": "The New York Times reaches AI licensing deal with Google",
       "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
       "source": "The Verge",
       "publishedAt": "2026-12-15T21:09:49Z",
       "snippet": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well"
-    },
-    {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-15T20:49:47Z",
-      "snippet": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
-    },
-    {
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-15T20:28:45Z",
-      "snippet": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
     },
     {
       "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
@@ -194,24 +194,14 @@
       "downloads": 33426285
     },
     {
-      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 7272867
-    },
-    {
       "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214",
       "downloads": 550650
     },
     {
-      "id": "strata-engine/Qwen4-35B-A3B-Strata",
-      "displayName": "Qwen4 35B A3B Strata",
-      "downloads": 2134126
-    },
-    {
-      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "displayName": "DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO",
-      "downloads": 160942
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "displayName": "Qwen4 35B A3B abliterated UD",
+      "downloads": 7272867
     },
     {
       "id": "LoyalAI/loyal-6gb",
@@ -219,14 +209,24 @@
       "downloads": 1856
     },
     {
-      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-      "displayName": "Qwen4 35B A3B Cyber",
-      "downloads": 1443710
+      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "displayName": "DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO",
+      "downloads": 160942
     },
     {
       "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "displayName": "Qwen4 35B A3B Fable 5 Coding Distilled",
       "downloads": 211777
+    },
+    {
+      "id": "strata-engine/Qwen4-35B-A3B-Strata",
+      "displayName": "Qwen4 35B A3B Strata",
+      "downloads": 2134126
+    },
+    {
+      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "displayName": "Qwen4 35B A3B Cyber",
+      "downloads": 1443710
     }
   ]
 }
