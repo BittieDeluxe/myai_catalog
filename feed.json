@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T10:16:12Z",
+  "updated": "2026-12-18T17:18:56Z",
   "news": [
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "snippet": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge",
+      "publishedAt": "2026-12-18T13:00:03Z",
+      "snippet": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real "
+    },
     {
       "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
@@ -9,11 +23,11 @@
       "snippet": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-18T01:32:25Z",
-      "snippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming."
+      "snippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming."
     },
     {
       "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
@@ -135,13 +149,6 @@
       "snippet": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the "
     },
     {
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-17T14:30:22Z",
-      "snippet": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging "
-    },
-    {
       "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
       "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
       "source": "The Verge",
@@ -168,65 +175,58 @@
       "source": "The Verge",
       "publishedAt": "2026-12-16T16:33:19Z",
       "snippet": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep"
-    },
-    {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "The Verge",
-      "publishedAt": "2026-12-16T15:45:27Z",
-      "snippet": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all gener"
     }
   ],
   "trending": [
     {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 5480647
-    },
-    {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 13846172
+      "downloads": 14535156
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "displayName": "Qwen4 35B A3B GSQ RCO",
+      "downloads": 5775642
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 34959868
+      "downloads": 36286946
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
-      "downloads": 90204
+      "downloads": 147378
     },
     {
       "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214",
-      "downloads": 1021422
+      "downloads": 1274213
     },
     {
       "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "displayName": "Qwen4 35B A3B Fable 5 Coding Distilled",
-      "downloads": 285698
+      "downloads": 378110
     },
     {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO",
-      "downloads": 269389
+      "downloads": 357581
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "displayName": "Qwen4 35B A3B abliterated UD",
-      "downloads": 7815924
+      "downloads": 8330856
     },
     {
       "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Swift Qwen4 35B A3B GSQ RCO",
-      "downloads": 365086
+      "downloads": 422351
     },
     {
       "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
       "displayName": "Gemma 4 31B Persona Voice",
-      "downloads": 185718
+      "downloads": 221095
     }
   ]
 }
