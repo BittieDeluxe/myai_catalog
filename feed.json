@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-17T23:18:33Z",
+  "updated": "2026-12-18T03:45:19Z",
   "news": [
+    {
+      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "publishedAt": "2026-12-18T02:01:55Z",
+      "snippet": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-18T01:32:25Z",
+      "snippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming."
+    },
+    {
+      "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-18T01:02:00Z",
+      "snippet": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+    },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
@@ -128,20 +149,6 @@
       "snippet": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come cry"
     },
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-17T04:53:24Z",
-      "snippet": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors."
-    },
-    {
-      "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-17T01:09:22Z",
-      "snippet": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
-    },
-    {
       "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "source": "The Verge",
@@ -168,25 +175,18 @@
       "source": "The Verge",
       "publishedAt": "2026-12-16T15:45:27Z",
       "snippet": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all gener"
-    },
-    {
-      "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "The Verge",
-      "publishedAt": "2026-12-16T13:13:06Z",
-      "snippet": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that the"
     }
   ],
   "trending": [
     {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 13846172
-    },
-    {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "displayName": "Qwen4 35B A3B GSQ RCO",
       "downloads": 5480647
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "displayName": "Qwen4 35B A3B Uncensored",
+      "downloads": 13846172
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
