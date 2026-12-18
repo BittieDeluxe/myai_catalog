@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18T17:18:56Z",
+  "updated": "2026-12-18T21:31:04Z",
   "news": [
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-18T20:48:26Z",
+      "snippet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode"
+    },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -41,7 +48,7 @@
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-17T22:16:36Z",
-      "snippet": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+      "snippet": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
     },
     {
       "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
@@ -62,21 +69,21 @@
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-17T20:52:29Z",
-      "snippet": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+      "snippet": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
     },
     {
       "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-17T19:55:41Z",
-      "snippet": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+      "snippet": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
     },
     {
-      "title": "Small pipes could be a big business\u2014if Autofac can automate it",
+      "title": "Small pipes could be a big business \u2014 if Autofac can automate it",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-17T19:30:32Z",
-      "snippet": "Venture capital\u2019s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig int"
+      "snippet": "Venture capital\u2019s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig in"
     },
     {
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
@@ -86,7 +93,7 @@
       "snippet": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to un"
     },
     {
-      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+      "title": "Mistral takes aim at China\u2019s open AI dominance with 2 new models",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-17T18:29:37Z",
@@ -135,13 +142,6 @@
       "snippet": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
     },
     {
-      "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-17T15:21:16Z",
-      "snippet": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
-    },
-    {
       "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
       "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "source": "The Verge",
@@ -184,14 +184,14 @@
       "downloads": 14535156
     },
     {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 5775642
-    },
-    {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
       "downloads": 36286946
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "displayName": "Qwen4 35B A3B GSQ RCO",
+      "downloads": 5775642
     },
     {
       "id": "LoyalAI/loyal-6gb",
@@ -219,14 +219,14 @@
       "downloads": 8330856
     },
     {
-      "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "displayName": "Swift Qwen4 35B A3B GSQ RCO",
-      "downloads": 422351
-    },
-    {
       "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
       "displayName": "Gemma 4 31B Persona Voice",
       "downloads": 221095
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "displayName": "Swift Qwen4 35B A3B GSQ RCO",
+      "downloads": 422351
     }
   ]
 }
