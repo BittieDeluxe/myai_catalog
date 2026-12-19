@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T13:47:43Z",
+  "updated": "2026-12-19T18:01:36Z",
   "news": [
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "publishedAt": "2026-12-19T15:00:00Z",
+      "snippet": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went "
+    },
+    {
+      "title": "Of course AI can\u2019t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "publishedAt": "2026-12-19T14:00:00Z",
+      "snippet": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the"
+    },
     {
       "title": "Our favorite Installer things of 2026",
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
@@ -161,20 +175,6 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-17T18:00:08Z",
       "snippet": "Claude can also now live translate a conversation with another person."
-    },
-    {
-      "title": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source": "The Verge",
-      "publishedAt": "2026-12-17T15:00:00Z",
-      "snippet": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the "
-    },
-    {
-      "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge",
-      "publishedAt": "2026-12-17T13:30:00Z",
-      "snippet": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come cry"
     }
   ],
   "trending": [
