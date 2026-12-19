@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:59:24Z",
+  "updated": "2026-12-19T07:22:44Z",
   "news": [
     {
       "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
@@ -219,14 +219,14 @@
       "downloads": 8330856
     },
     {
-      "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "displayName": "Swift Qwen4 35B A3B GSQ RCO",
-      "downloads": 422351
-    },
-    {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "displayName": "Qwen4 35B A3B Strata",
       "downloads": 2322089
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "displayName": "Swift Qwen4 35B A3B GSQ RCO",
+      "downloads": 422351
     }
   ]
 }
