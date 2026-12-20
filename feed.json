@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-20T09:53:04Z",
+  "updated": "2026-12-20T15:30:47Z",
   "news": [
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "publishedAt": "2026-12-20T11:59:15Z",
+      "snippet": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a gr"
+    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -163,13 +170,6 @@
       "snippet": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "The Verge",
-      "publishedAt": "2026-12-17T18:12:25Z",
-      "snippet": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the "
-    },
-    {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "source": "TechCrunch",
@@ -181,52 +181,52 @@
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 37639329
+      "downloads": 38873202
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 15230957
+      "downloads": 15903735
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
-      "downloads": 219511
-    },
-    {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 6040017
+      "downloads": 265439
     },
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 134024
+      "downloads": 950703
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "displayName": "Qwen4 35B A3B GSQ RCO",
+      "downloads": 6218214
     },
     {
       "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214",
-      "downloads": 1469690
+      "downloads": 1618145
     },
     {
       "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "displayName": "Qwen4 35B A3B Fable 5 Coding Distilled",
-      "downloads": 468812
+      "downloads": 599064
     },
     {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO",
-      "downloads": 446872
+      "downloads": 534671
     },
     {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "displayName": "Muse Glimmer 1.5 30B Uncensored",
-      "downloads": 58407
+      "downloads": 648849
     },
     {
       "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
       "displayName": "NemoChonk Nano 95B A7B Preview",
-      "downloads": 480233
+      "downloads": 1597000
     }
   ]
 }
