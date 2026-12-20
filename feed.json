@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-20T15:30:47Z",
+  "updated": "2026-12-20T19:45:12Z",
   "news": [
+    {
+      "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-20T17:26:34Z",
+      "snippet": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry."
+    },
+    {
+      "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-20T16:10:00Z",
+      "snippet": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+    },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -161,28 +175,9 @@
       "source": "The Verge",
       "publishedAt": "2026-12-17T18:53:08Z",
       "snippet": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to un"
-    },
-    {
-      "title": "Mistral takes aim at China\u2019s open AI dominance with 2 new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-17T18:29:37Z",
-      "snippet": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
-    },
-    {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-17T18:09:35Z",
-      "snippet": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
     }
   ],
   "trending": [
-    {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "displayName": "Qwen4 35B A3B",
-      "downloads": 38873202
-    },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
@@ -192,6 +187,11 @@
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
       "downloads": 265439
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "displayName": "Qwen4 35B A3B",
+      "downloads": 38873202
     },
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
@@ -209,11 +209,6 @@
       "downloads": 1618145
     },
     {
-      "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "displayName": "Qwen4 35B A3B Fable 5 Coding Distilled",
-      "downloads": 599064
-    },
-    {
       "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO",
       "downloads": 534671
@@ -222,6 +217,11 @@
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "displayName": "Muse Glimmer 1.5 30B Uncensored",
       "downloads": 648849
+    },
+    {
+      "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "displayName": "Qwen4 35B A3B Fable 5 Coding Distilled",
+      "downloads": 599064
     },
     {
       "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
