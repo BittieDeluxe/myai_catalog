@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:46:12Z",
+  "updated": "2026-12-21T11:28:08Z",
   "news": [
     {
       "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
@@ -181,52 +181,52 @@
     {
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
-      "downloads": 265439
-    },
-    {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 15903735
-    },
-    {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "displayName": "Qwen4 35B A3B",
-      "downloads": 38873202
+      "downloads": 302373
     },
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 950703
+      "downloads": 1540448
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "displayName": "Qwen4 35B A3B Uncensored",
+      "downloads": 16469910
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "displayName": "Qwen4 35B A3B",
+      "downloads": 40032138
     },
     {
       "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214",
-      "downloads": 1618145
-    },
-    {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "displayName": "Qwen4 35B A3B GSQ RCO",
-      "downloads": 6218214
-    },
-    {
-      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "displayName": "DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO",
-      "downloads": 534671
+      "downloads": 1735781
     },
     {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "displayName": "Muse Glimmer 1.5 30B Uncensored",
-      "downloads": 648849
+      "downloads": 1335499
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "displayName": "Qwen4 35B A3B GSQ RCO",
+      "downloads": 6395718
+    },
+    {
+      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "displayName": "DeepSeek V4.1 Flash 1214 Uncensored GSQ RCO",
+      "downloads": 614641
     },
     {
       "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
       "displayName": "NemoChonk Nano 95B A7B Preview",
-      "downloads": 1597000
+      "downloads": 2414194
     },
     {
-      "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "displayName": "Qwen4 35B A3B Fable 5 Coding Distilled",
-      "downloads": 599064
+      "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "displayName": "Muse Glimmer 1.5 30B",
+      "downloads": 934142
     }
   ]
 }
