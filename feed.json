@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-20T23:00:58Z",
+  "updated": "2026-12-21T03:46:12Z",
   "news": [
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "publishedAt": "2026-12-21T02:03:04Z",
+      "snippet": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal mode"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-21T01:00:00Z",
+      "snippet": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+    },
     {
       "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -161,32 +175,18 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-17T20:58:38Z",
       "snippet": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
-    },
-    {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-17T20:52:29Z",
-      "snippet": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge",
-      "publishedAt": "2026-12-17T18:53:08Z",
-      "snippet": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to un"
     }
   ],
   "trending": [
     {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 15903735
-    },
-    {
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
       "downloads": 265439
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "displayName": "Qwen4 35B A3B Uncensored",
+      "downloads": 15903735
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
