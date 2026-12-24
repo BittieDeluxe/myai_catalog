@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-24T13:08:44Z",
+  "updated": "2026-12-24T19:45:12Z",
   "news": [
+    {
+      "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "publishedAt": "2026-12-24T18:00:00Z",
+      "snippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic opera"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-24T16:01:28Z",
+      "snippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-24T15:00:00Z",
+      "snippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    },
+    {
+      "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "publishedAt": "2026-12-24T13:08:03Z",
+      "snippet": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on"
+    },
+    {
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "publishedAt": "2026-12-24T12:00:00Z",
+      "snippet": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data cente"
+    },
     {
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
@@ -79,13 +114,6 @@
       "snippet": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offe"
     },
     {
-      "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "source": "The Verge",
-      "publishedAt": "2026-12-22T22:54:35Z",
-      "snippet": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi"
-    },
-    {
       "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "source": "TechCrunch",
@@ -98,13 +126,6 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-22T20:43:51Z",
       "snippet": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise."
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "source": "The Verge",
-      "publishedAt": "2026-12-22T19:43:10Z",
-      "snippet": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any s"
     },
     {
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -135,13 +156,6 @@
       "snippet": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut."
     },
     {
-      "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge",
-      "publishedAt": "2026-12-22T13:27:18Z",
-      "snippet": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on De"
-    },
-    {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "TechCrunch",
@@ -161,20 +175,6 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-21T20:14:47Z",
       "snippet": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-21T19:30:00Z",
-      "snippet": "Pricing will remain the same for both models."
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-21T18:13:37Z",
-      "snippet": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha"
     }
   ],
   "trending": [
@@ -194,6 +194,11 @@
       "downloads": 432159
     },
     {
+      "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "displayName": "NemoChonk Nano 95B A7B Preview",
+      "downloads": 3033715
+    },
+    {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
       "downloads": 43338531
@@ -202,11 +207,6 @@
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
       "downloads": 18367321
-    },
-    {
-      "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-      "displayName": "NemoChonk Nano 95B A7B Preview",
-      "downloads": 3033715
     },
     {
       "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
