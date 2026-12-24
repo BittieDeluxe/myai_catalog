@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:30:46Z",
+  "updated": "2026-12-24T04:42:31Z",
   "news": [
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
@@ -14,6 +14,13 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-23T18:51:10Z",
       "snippet": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-23T18:12:10Z",
+      "snippet": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
     },
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -168,13 +175,6 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-21T18:13:37Z",
       "snippet": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-21T18:05:35Z",
-      "snippet": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
     }
   ],
   "trending": [
@@ -209,14 +209,14 @@
       "downloads": 2878471
     },
     {
-      "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
-      "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 1389125
-    },
-    {
       "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "displayName": "Muse Glimmer 1.5 30B GSQ RCO",
       "downloads": 304744
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "displayName": "Muse Glimmer 1.5 30B",
+      "downloads": 1389125
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
