@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:58:32Z",
+  "updated": "2026-12-25T19:31:47Z",
   "news": [
     {
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -181,32 +181,22 @@
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 2784389
+      "downloads": 3129709
     },
     {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "displayName": "Muse Glimmer 1.5 30B Uncensored",
-      "downloads": 3311434
+      "downloads": 3696798
     },
     {
       "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "displayName": "Muse Glimmer 1.5 30B GSQ RCO",
-      "downloads": 538169
-    },
-    {
-      "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-      "displayName": "NemoChonk Nano 95B A7B Preview",
-      "downloads": 3033715
+      "downloads": 737113
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
-      "downloads": 432159
-    },
-    {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "displayName": "Qwen4 35B A3B",
-      "downloads": 44439967
+      "downloads": 467677
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -214,14 +204,24 @@
       "downloads": 18919426
     },
     {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "displayName": "Qwen4 35B A3B",
+      "downloads": 44439967
+    },
+    {
       "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
       "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 1573580
+      "downloads": 1743989
     },
     {
       "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "displayName": "NVIDIA Nemotron Labs Dory2.0 4B",
-      "downloads": 26381
+      "downloads": 58433
+    },
+    {
+      "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "displayName": "NemoChonk Nano 95B A7B Preview",
+      "downloads": 3248624
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
