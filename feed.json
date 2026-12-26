@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:39:47Z",
+  "updated": "2026-12-26T04:23:18Z",
   "news": [
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -219,14 +219,14 @@
       "downloads": 3248624
     },
     {
-      "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
-      "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 1743989
-    },
-    {
       "id": "neuphonic/neutts-mini-1",
       "displayName": "neutts mini 1",
       "downloads": 5655
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "displayName": "Muse Glimmer 1.5 30B",
+      "downloads": 1743989
     }
   ]
 }
