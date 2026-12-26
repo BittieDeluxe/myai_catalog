@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:23:18Z",
+  "updated": "2026-12-26T12:19:58Z",
   "news": [
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -181,52 +181,52 @@
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 3129709
+      "downloads": 3483991
     },
     {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "displayName": "Muse Glimmer 1.5 30B Uncensored",
-      "downloads": 3696798
+      "downloads": 4087239
     },
     {
       "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "displayName": "Muse Glimmer 1.5 30B GSQ RCO",
-      "downloads": 737113
+      "downloads": 944453
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
-      "downloads": 467677
-    },
-    {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 18919426
-    },
-    {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "displayName": "Qwen4 35B A3B",
-      "downloads": 44439967
+      "downloads": 501616
     },
     {
       "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "displayName": "NVIDIA Nemotron Labs Dory2.0 4B",
-      "downloads": 58433
+      "downloads": 83656
     },
     {
-      "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-      "displayName": "NemoChonk Nano 95B A7B Preview",
-      "downloads": 3248624
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "displayName": "Qwen4 35B A3B Uncensored",
+      "downloads": 19472717
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "displayName": "Qwen4 35B A3B",
+      "downloads": 45416287
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "displayName": "neutts mini 1",
-      "downloads": 5655
+      "downloads": 7353
     },
     {
-      "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
-      "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 1743989
+      "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "displayName": "NemoChonk Nano 95B A7B Preview",
+      "downloads": 3365555
+    },
+    {
+      "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "displayName": "DeepSeek V4.1 Flash 1214 GSQ RCO",
+      "downloads": 1709605
     }
   ]
 }
