@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T18:36:28Z",
+  "updated": "2026-12-26T23:21:01Z",
   "news": [
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-26T21:30:32Z",
+      "snippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e"
+    },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -168,13 +175,6 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-22T15:00:00Z",
       "snippet": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp"
-    },
-    {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-22T13:33:18Z",
-      "snippet": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut."
     }
   ],
   "trending": [
