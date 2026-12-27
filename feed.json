@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:01:08Z",
+  "updated": "2026-12-27T12:34:36Z",
   "news": [
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -184,19 +184,14 @@
       "downloads": 3483991
     },
     {
-      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "displayName": "Muse Glimmer 1.5 30B Uncensored",
-      "downloads": 4087239
-    },
-    {
       "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "displayName": "Muse Glimmer 1.5 30B GSQ RCO",
       "downloads": 944453
     },
     {
-      "id": "LoyalAI/loyal-6gb",
-      "displayName": "loyal 6gb",
-      "downloads": 501616
+      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "displayName": "Muse Glimmer 1.5 30B Uncensored",
+      "downloads": 4087239
     },
     {
       "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
@@ -204,9 +199,9 @@
       "downloads": 83656
     },
     {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 19472717
+      "id": "LoyalAI/loyal-6gb",
+      "displayName": "loyal 6gb",
+      "downloads": 501616
     },
     {
       "id": "neuphonic/neutts-mini-1",
@@ -214,19 +209,24 @@
       "downloads": 7353
     },
     {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "displayName": "Qwen4 35B A3B Uncensored",
+      "downloads": 19472717
+    },
+    {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
       "downloads": 45416287
     },
     {
-      "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "displayName": "DeepSeek V4.1 Flash 1214 GSQ RCO",
-      "downloads": 1709605
-    },
-    {
       "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "displayName": "NemoChonk Nano 95B A7B Preview GSQ RCO",
       "downloads": 325572
+    },
+    {
+      "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "displayName": "DeepSeek V4.1 Flash 1214 GSQ RCO",
+      "downloads": 1709605
     }
   ]
 }
