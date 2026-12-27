@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-27T12:34:36Z",
+  "updated": "2026-12-27T18:41:07Z",
   "news": [
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T17:00:00Z",
+      "snippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China\u2019s payment sector and a string of data breaches puts millions of people\u2019s personal information at risk across the region."
+    },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -168,65 +175,58 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-22T15:45:15Z",
       "snippet": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-22T15:00:00Z",
-      "snippet": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp"
     }
   ],
   "trending": [
     {
-      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 3483991
-    },
-    {
       "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "displayName": "Muse Glimmer 1.5 30B GSQ RCO",
-      "downloads": 944453
+      "downloads": 1166392
+    },
+    {
+      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "displayName": "Muse Glimmer 1.5 30B",
+      "downloads": 3765139
     },
     {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "displayName": "Muse Glimmer 1.5 30B Uncensored",
-      "downloads": 4087239
+      "downloads": 4688284
     },
     {
       "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "displayName": "NVIDIA Nemotron Labs Dory2.0 4B",
-      "downloads": 83656
+      "downloads": 122439
     },
     {
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
-      "downloads": 501616
+      "downloads": 535811
     },
     {
       "id": "neuphonic/neutts-mini-1",
       "displayName": "neutts mini 1",
-      "downloads": 7353
+      "downloads": 9539
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
-      "downloads": 19472717
+      "downloads": 19971665
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "displayName": "Qwen4 35B A3B",
-      "downloads": 45416287
+      "downloads": 46486217
     },
     {
       "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "displayName": "NemoChonk Nano 95B A7B Preview GSQ RCO",
-      "downloads": 325572
+      "downloads": 528057
     },
     {
       "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
       "displayName": "DeepSeek V4.1 Flash 1214 GSQ RCO",
-      "downloads": 1709605
+      "downloads": 2319254
     }
   ]
 }
