@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-27T18:41:07Z",
+  "updated": "2026-12-27T23:26:48Z",
   "news": [
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T22:15:00Z",
+      "snippet": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\""
+    },
+    {
+      "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-27T19:32:22Z",
+      "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -161,20 +175,6 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-22T20:43:51Z",
       "snippet": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise."
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-22T16:41:50Z",
-      "snippet": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-22T15:45:15Z",
-      "snippet": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
     }
   ],
   "trending": [
