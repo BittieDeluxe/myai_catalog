@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:21:01Z",
+  "updated": "2026-12-27T04:01:08Z",
   "news": [
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -209,14 +209,14 @@
       "downloads": 19472717
     },
     {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "displayName": "Qwen4 35B A3B",
-      "downloads": 45416287
-    },
-    {
       "id": "neuphonic/neutts-mini-1",
       "displayName": "neutts mini 1",
       "downloads": 7353
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "displayName": "Qwen4 35B A3B",
+      "downloads": 45416287
     },
     {
       "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
