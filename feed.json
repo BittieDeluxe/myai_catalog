@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-28T15:28:05Z",
+  "updated": "2026-12-29T00:24:27Z",
   "news": [
+    {
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-28T22:30:28Z",
+      "snippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-28T21:27:00Z",
+      "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds."
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-28T20:33:01Z",
+      "snippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    },
     {
       "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
@@ -55,7 +76,7 @@
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-26T21:30:32Z",
-      "snippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e"
+      "snippet": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e"
     },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -149,32 +170,11 @@
       "snippet": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-23T16:43:29Z",
-      "snippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
-    },
-    {
       "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "source": "The Verge",
       "publishedAt": "2026-12-23T16:07:21Z",
       "snippet": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonpro"
-    },
-    {
-      "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-22T21:13:30Z",
-      "snippet": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-22T20:43:51Z",
-      "snippet": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise."
     }
   ],
   "trending": [
@@ -184,14 +184,19 @@
       "downloads": 1419588
     },
     {
+      "id": "neuphonic/neutts-mini-1",
+      "displayName": "neutts mini 1",
+      "downloads": 11747
+    },
+    {
       "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "displayName": "NVIDIA Nemotron Labs Dory2.0 4B",
       "downloads": 148800
     },
     {
-      "id": "neuphonic/neutts-mini-1",
-      "displayName": "neutts mini 1",
-      "downloads": 11747
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "displayName": "Qwen4 35B A3B",
+      "downloads": 47589146
     },
     {
       "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
@@ -212,11 +217,6 @@
       "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "displayName": "NemoChonk Nano 95B A7B Preview GSQ RCO",
       "downloads": 727970
-    },
-    {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "displayName": "Qwen4 35B A3B",
-      "downloads": 47589146
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
