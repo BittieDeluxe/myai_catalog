@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-29T23:00:12Z",
+  "updated": "2026-12-30T04:45:12Z",
   "news": [
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T00:02:26Z",
+      "snippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-29T23:23:56Z",
+      "snippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
     {
       "title": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -161,20 +175,6 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-24T22:32:42Z",
       "snippet": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-24T16:01:28Z",
-      "snippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "snippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
     }
   ],
   "trending": [
@@ -214,11 +214,6 @@
       "downloads": 4301820
     },
     {
-      "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "displayName": "DeepSeek V4.1 Flash 1214 GSQ RCO",
-      "downloads": 3034979
-    },
-    {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
       "downloads": 21114061
@@ -227,6 +222,11 @@
       "id": "LoyalAI/loyal-6gb",
       "displayName": "loyal 6gb",
       "downloads": 589574
+    },
+    {
+      "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "displayName": "DeepSeek V4.1 Flash 1214 GSQ RCO",
+      "downloads": 3034979
     }
   ]
 }
