@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:30:55Z",
+  "updated": "2026-12-31T02:06:02Z",
   "news": [
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -189,14 +189,14 @@
       "downloads": 50615288
     },
     {
-      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "displayName": "NVIDIA Nemotron Labs Dory2.0 4B",
-      "downloads": 206344
-    },
-    {
       "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "displayName": "NemoChonk Nano 95B A7B Preview GSQ RCO",
       "downloads": 1108093
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "displayName": "NVIDIA Nemotron Labs Dory2.0 4B",
+      "downloads": 206344
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -204,14 +204,14 @@
       "downloads": 21597927
     },
     {
-      "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "displayName": "Muse Glimmer 1.5 30B GSQ RCO",
-      "downloads": 1775737
-    },
-    {
       "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "displayName": "Muse Glimmer 1.5 30B Uncensored",
       "downloads": 5452011
+    },
+    {
+      "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "displayName": "Muse Glimmer 1.5 30B GSQ RCO",
+      "downloads": 1775737
     },
     {
       "id": "LoyalAI/loyal-6gb",
