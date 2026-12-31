@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:06:02Z",
+  "updated": "2026-12-31T11:53:04Z",
   "news": [
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -219,14 +219,14 @@
       "downloads": 611538
     },
     {
-      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "displayName": "Muse Glimmer 1.5 30B",
-      "downloads": 4523281
-    },
-    {
       "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "displayName": "Muse Glimmer 1.5 30B Ora",
       "downloads": 198772
+    },
+    {
+      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "displayName": "Muse Glimmer 1.5 30B",
+      "downloads": 4523281
     }
   ]
 }
