@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:12:10Z",
+  "updated": "2027-01-02T04:40:17Z",
   "news": [
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -189,9 +189,9 @@
       "downloads": 53237403
     },
     {
-      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "displayName": "NVIDIA Nemotron Labs Dory2.0 4B",
-      "downloads": 243592
+      "id": "pewdsiepie/Ajax-9B-GGUF",
+      "displayName": "Ajax 9B",
+      "downloads": 574
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
@@ -199,14 +199,14 @@
       "downloads": 22673218
     },
     {
+      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "displayName": "NVIDIA Nemotron Labs Dory2.0 4B",
+      "downloads": 243592
+    },
+    {
       "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
       "displayName": "Muse Glimmer 1.5 30B Ora",
       "downloads": 256388
-    },
-    {
-      "id": "pewdsiepie/Ajax-9B-GGUF",
-      "displayName": "Ajax 9B",
-      "downloads": 574
     },
     {
       "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
@@ -224,9 +224,9 @@
       "downloads": 405111
     },
     {
-      "id": "LoyalAI/loyal-6gb",
-      "displayName": "loyal 6gb",
-      "downloads": 638692
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "displayName": "Qwen4 35B A3B abliterated UD",
+      "downloads": 14189170
     }
   ]
 }
