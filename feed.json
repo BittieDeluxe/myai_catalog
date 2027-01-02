@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:40:17Z",
+  "updated": "2027-01-02T12:56:29Z",
   "news": [
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -194,6 +194,11 @@
       "downloads": 574
     },
     {
+      "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "displayName": "Muse Glimmer 1.5 30B Ora",
+      "downloads": 256388
+    },
+    {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "displayName": "Qwen4 35B A3B Uncensored",
       "downloads": 22673218
@@ -204,19 +209,9 @@
       "downloads": 243592
     },
     {
-      "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
-      "displayName": "Muse Glimmer 1.5 30B Ora",
-      "downloads": 256388
-    },
-    {
       "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
       "displayName": "NemoChonk Nano 95B A7B Preview GSQ RCO",
       "downloads": 1403637
-    },
-    {
-      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "displayName": "Muse Glimmer 1.5 30B Uncensored",
-      "downloads": 5866419
     },
     {
       "id": "openbmb/MiniCPM-o-5_5-gguf",
@@ -227,6 +222,11 @@
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "displayName": "Qwen4 35B A3B abliterated UD",
       "downloads": 14189170
+    },
+    {
+      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "displayName": "Muse Glimmer 1.5 30B Uncensored",
+      "downloads": 5866419
     }
   ]
 }
